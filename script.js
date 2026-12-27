@@ -30,7 +30,7 @@ document.getElementById('year').textContent = new Date().getFullYear();
 
 // Configure the recipient in this file before publishing if you want the form
 // to open a pre-addressed email. No form data is sent to or stored by this site.
-const CONTACT_EMAIL = '';
+const CONTACT_EMAIL = 'teezroxcorporation@gmail.com';
 const form = document.getElementById('contact-form');
 const formNote = document.getElementById('form-note');
 form.addEventListener('submit', event => {
